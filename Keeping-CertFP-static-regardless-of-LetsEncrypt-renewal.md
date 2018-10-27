@@ -1,4 +1,4 @@
-Set `certfp_method = spki_sha256;` or other beginning with `spki_`and check the new fingerprint with 
+Set `certfp_method = spki_sha512;` or other beginning with `spki_`and check the new fingerprint with 
 
 * https://github.com/charybdis-ircd/charybdis/blob/charybdis-4.1.1/doc/reference.conf#L1414-L1428
 
