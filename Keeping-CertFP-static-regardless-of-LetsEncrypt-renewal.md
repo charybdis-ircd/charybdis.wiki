@@ -1,0 +1,11 @@
+Set `certfp_method = spki_sha256;` or other beginning with `spki_`and check the new fingerprint with 
+
+* https://github.com/charybdis-ircd/charybdis/blob/charybdis-4.1.1/doc/reference.conf#L1414-L1428
+
+```
+$CHARYBDIS-INSTALL-PATH/bin/charybdis-mkfingerprint spki_sha512 $CHARYBDIS-INSTALL-PATH/etc/ssl/cert.pem 
+```
+
+and use the output as server fingerprint.
+
+**WARNING**: This also affects user certfp's so users using certfp may not get identified automatically.
