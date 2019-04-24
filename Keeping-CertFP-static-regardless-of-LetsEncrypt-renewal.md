@@ -9,3 +9,5 @@ $CHARYBDIS-INSTALL-PATH/bin/charybdis-mkfingerprint spki_sha512 $CHARYBDIS-INSTA
 and use the output as server fingerprint.
 
 **WARNING**: This also affects user certfp's so users using certfp may not get identified automatically.
+
+Alternative method to get the server SPKI is running `gnutls-cli host:port`, taking public-key-id and adjusting it into form `SPKI:SHA2-256:...`
