@@ -11,3 +11,5 @@ and use the output as server fingerprint.
 **WARNING**: This also affects user certfp's so users using certfp may not get identified automatically.
 
 Alternative method to get the server SPKI is running `gnutls-cli host:port`, taking public-key-id and adjusting it into form `SPKI:SHA2-256:...`
+
+**WARNING**: Certbot users be sure to run it with `--reuse-key` flag or it will generate entirely new keys changing the fingerprint. E.g. `certbot renew --reuse-key`
