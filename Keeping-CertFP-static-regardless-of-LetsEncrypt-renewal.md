@@ -12,4 +12,4 @@ and use the output as server fingerprint.
 
 Alternative method to get the server SPKI is running `gnutls-cli host:port`, taking public-key-id and adjusting it into form `SPKI:SHA2-256:...`
 
-**WARNING**: Certbot users be sure to run it with `--reuse-key` flag or it will generate entirely new keys changing the fingerprint. E.g. `certbot renew --reuse-key`
+**WARNING**: Certbot users be sure to run it with `--reuse-key` flag or it will generate entirely new keys changing the fingerprint. E.g. `certbot renew --reuse-key` You will also need to change the automagic command in `/etc/cron.d/certbot` and if you use systemd, `ExecStart` line of `certbot.service`. See `systemctl show certbot.service | grep ExecStart` and `systemctl edit certbot.service`
